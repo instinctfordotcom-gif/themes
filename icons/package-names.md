@@ -57,3 +57,50 @@ as soon as the names are read.
 
 Blockroom (`com.instinct.ironborders`, read from its APK) is verified but its
 launcher icon is not a raster in the APK, so its mark is not lifted yet.
+
+## At 192 a tile carries a symbol only
+
+A wordmark is never right at this size, for any app. The full logo - symbol plus
+the app's name spelled out beside it - reads at 1024, where the artwork is
+checked, and turns to mush at 192, where it is actually seen. On a dark tile a
+dark wordmark disappears completely.
+
+This is the same failure as shipping a monochrome file as if it were colour:
+right in the file, wrong on the phone. Discord, Reddit, Twitch and ChatGPT all
+failed this way on 31 Dec; Netflix, Opera and OneDrive passed because their
+marks are a shape with a colour and no type.
+
+So: crop the symbol free of the word - the mascot, the Snoo, the glitch, the
+knot - and set it larger in the tile. If an app has no symbol without its name,
+the icon waits rather than shipping a word nobody can read.
+
+## Drawer batch, verified 31 Dec 2026
+
+Each Play listing opened and its title matched to the label in his drawer.
+
+| App | Package | How |
+| --- | --- | --- |
+| Amazon Shopping | `com.amazon.mShop.android.shopping` | Play listing |
+| Discord | `com.discord` | Play listing |
+| Duolingo | `com.duolingo` | Play listing |
+| Netflix | `com.netflix.mediaclient` | Play listing |
+| OneDrive | `com.microsoft.skydrive` | Play listing |
+| Opera | `com.opera.browser` | Play listing |
+| Reddit | `com.reddit.frontpage` | Play listing |
+| Twitch | `tv.twitch.android.app` | Play listing |
+| ChatGPT | `com.openai.chatgpt` | Play listing |
+| Roblox | `com.roblox.client` | Play listing |
+| Snapchat | `com.snapchat.android` | Play listing |
+| Uber | `com.ubercab` | Play listing |
+| Minecraft | `com.mojang.minecraftpe` | Play listing |
+| Firefox | `org.mozilla.firefox` | Play listing |
+| Fortnite | `com.epicgames.fortnite` | Play listing |
+| PUBG MOBILE | `com.tencent.ig` | Play listing |
+| 8 Ball Pool | `com.miniclip.eightballpool` | Play listing |
+| CapCut | `com.lemon.lvoverseas` | Play listing |
+| Truecaller | `com.truecaller` | Play listing |
+| SHAREit | `com.lenovo.anyshare.gps` | Play listing |
+
+A verified name means the name is right. It does not mean the icon is drawn or
+in the package: Snapchat, Fortnite and SHAREit have names but no mark yet, and
+a mark traced from a screenshot is worse than a missing icon.
