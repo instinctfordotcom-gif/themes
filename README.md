@@ -6,6 +6,7 @@ Each theme lives in its own folder with an install page and the `.mtz` it instal
 
 | Theme | What it changes | Page |
 | --- | --- | --- |
+| [icons](icons/) | Liquid glass icon pack: Chrome, Spotify, Play Store and Camera, the first four of the drawer | <https://instinctfordotcom-gif.github.io/themes/icons/> |
 | [boot](boot/) | Boot animation only — an edge-lit glass row that loops while the phone boots | <https://instinctfordotcom-gif.github.io/themes/boot/> |
 
 ## Installing
