@@ -104,3 +104,34 @@ Each Play listing opened and its title matched to the label in his drawer.
 A verified name means the name is right. It does not mean the icon is drawn or
 in the package: Snapchat, Fortnite and SHAREit have names but no mark yet, and
 a mark traced from a screenshot is worse than a missing icon.
+
+## A mark needs mass
+
+The pack's lighting darkens the edge of every mark so the glass reads as glass. That
+is what makes the icons look like they are inside something. It also means a mark
+made of thin lines dies at 192: the edge darkening eats the stroke until nothing is
+left but a ghost.
+
+Amazon's smile alone was the test case. The shape was right and the colour was right,
+and at 192 on the dark tile it was invisible. Setting it bigger did not help, because
+the stroke itself was thin. The `a` with the smile worked immediately, because the
+letter has body.
+
+So an icon is judged on three things at 192, not two: shape, colour, and **mass**. A
+mark made of strokes - a thin arc, a hairline outline, a script wordmark - either
+gets a solid form to sit on, or waits. This is the other half of the symbol-only rule:
+that one is about what can be read at the size, this one is about what survives the
+lighting.
+
+## The mark in the brand's own colour, or colours
+
+The pack carries both, and that is consistent as long as the rule is the brand's own
+answer and not ours: Chrome is four colours because Chrome is four colours; Duolingo
+is one green because Duolingo is one green; Amazon is one orange because the `a` and
+the smile are one orange. A multi-colour mark is not richer than a single-hue one, and
+a single-hue mark is not a placeholder for a gradient.
+
+So: take the mark and the colour, or colours, from the brand itself - its design
+system, its own site, its app on his phone. Never "improve" a flat mark into a
+gradient, and never flatten a multi-colour mark into a tint. Both are the same
+mistake: replacing the brand's answer with ours.
