@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Liquid Glass — boot animation</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 28px 20px 64px;
+    background: #000; color: #e9edf5;
+    font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 620px; margin: 0 auto; }
+  h1 { font-size: 26px; font-weight: 600; letter-spacing: -0.01em; margin: 0 0 6px; }
+  .sub { color: #8e97a8; font-size: 15px; margin: 0 0 22px; }
+  .phone {
+    position: relative; margin: 0 auto 22px; width: 100%; max-width: 300px;
+    aspect-ratio: 1080 / 2392; border-radius: 26px; overflow: hidden;
+    border: 1px solid #23262e; background: #000;
+    box-shadow: 0 0 0 1px rgba(255,255,255,.03), 0 18px 60px rgba(120,150,255,.07);
+  }
+  .phone video { width: 100%; height: 100%; display: block; object-fit: cover; }
+  h2 { font-size: 15px; text-transform: uppercase; letter-spacing: .08em; color: #8e97a8; font-weight: 600; margin: 30px 0 10px; }
+  p { margin: 0 0 12px; color: #cdd4e0; }
+  ol, ul { margin: 0 0 12px; padding-left: 22px; color: #cdd4e0; }
+  li { margin-bottom: 9px; }
+  b, strong { color: #fff; font-weight: 600; }
+  .dl {
+    display: block; text-align: center; text-decoration: none;
+    background: #eef2ff; color: #0a0d14; font-weight: 650; font-size: 16px;
+    padding: 15px 18px; border-radius: 14px; margin: 8px 0 6px;
+  }
+  .dl:active { transform: scale(.99); }
+  .meta { text-align: center; color: #737d90; font-size: 13px; margin: 0 0 8px; }
+  .note {
+    border-left: 2px solid #2b3040; padding: 2px 0 2px 14px;
+    color: #97a1b3; font-size: 14.5px; margin: 14px 0;
+  }
+  code { font: 13px/1.4 ui-monospace, Menlo, monospace; background: #12151c; padding: 2px 6px; border-radius: 5px; color: #b8c4d8; }
+  footer { color: #5d6677; font-size: 13px; margin-top: 36px; border-top: 1px solid #171b23; padding-top: 16px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Liquid Glass</h1>
+  <p class="sub">A boot animation for the Redmi Note 15 5G · HyperOS 3</p>
+
+  <div class="phone">
+    <video src="media/liquid-glass-boot.mp4" autoplay muted loop playsinline></video>
+  </div>
+
+  <a class="dl" href="LiquidGlass-Boot-Test.mtz" download>Download the theme (.mtz)</a>
+  <p class="meta">15.9 MB · 1080 × 2392 · made for this phone's screen</p>
+
+  <h2>What it is</h2>
+  <p>Black screen. A white glow sits just outside the frame and breathes, as if light were spilling in from off the edge of the glass. Five glass dots wait in the middle, dark, lit only by that glow. The bright part of the glow travels around the border, and the dots brighten and dim as it passes — the loading light <em>is</em> the moving glow, not a thing drawn on top of it.</p>
+  <p>It loops, so it runs for however long the phone takes to boot.</p>
+  <div class="note">The clip above ends with the dots pulling together and fading. On the phone that ending can't play: Android stops the boot animation the moment booting finishes, and a step after a looping step never runs. What you'll see on the phone is the opening, then the loop, until the system takes over.</div>
+
+  <h2>Install</h2>
+  <ol>
+    <li>Download the <code>.mtz</code> above. It saves to <b>Downloads</b>. If your browser renamed it to <code>.zip</code>, rename it back so it ends in <code>.mtz</code>.</li>
+    <li>Open the <b>Themes</b> app.</li>
+    <li>Try the official way first: <b>Themes → My account</b> (bottom right) <b>→ Themes → scroll to the bottom → Import</b>. On many global HyperOS builds this button isn't there.</li>
+    <li>If there's no Import, you need an installer app — <b>MTZ Installer Pro</b> or <b>MTZ Applier</b>. Install it, allow installing unknown apps, then turn on its accessibility service (it shows up as <b>Hyper Theme Service</b> under <b>Settings → Accessibility → Downloaded apps</b>), set its battery to <b>No restrictions</b>, allow autostart, and lock it in Recents.</li>
+    <li>In the installer tap <b>Apply MTZ</b>, pick the file, and don't touch the screen until it says the theme applied.</li>
+    <li>The Themes app will probably still say <b>Default</b>. That label doesn't refresh — ignore it.</li>
+    <li><b>Reboot.</b> A boot animation only shows at boot, so the reboot is the test.</li>
+  </ol>
+
+  <h2>If the phone refuses it</h2>
+  <p>Nothing breaks. You'll either tap the file and nothing happens, or the theme never appears in the list. Nothing is written to the system and the stock boot animation stays. That's the point of testing with a boot animation rather than icons — the worst case is the boot you already have.</p>
+  <p>To undo it at any time: <b>Themes → Default theme → Apply</b>.</p>
+
+  <h2>What's inside</h2>
+  <p>A theme carrying one thing: <code>boots/bootanimation.zip</code>, 133 frames at 24 fps, plus a preview image. No icons, no wallpaper, no lock screen. The frames were rendered at the phone's exact panel size, 1080 × 2392, taken from Xiaomi's own spec sheet for this model.</p>
+
+  <footer>Built for Eyad. Nothing here is from Xiaomi; the stock boot animation is one tap away if you don't like it.</footer>
+</div>
+</body>
+</html>
