@@ -49,13 +49,14 @@
   <img class="hero" src="at-launcher.png" alt="Chrome, Spotify, Play Store and Camera at launcher size, on a dark and on a light wallpaper">
 
   <a class="dl" href="LiquidGlass-Icons-Phase1.mtz" download>Download the theme (.mtz)</a>
-  <p class="meta">152 KB · 4 icons · 192 px · first four of about 150</p>
+  <p class="meta">455 KB · 17 icons · 192 px</p>
 
   <h2>What it is</h2>
   <p>The tile is transparent glass. Your wallpaper reads through it, one thin bright edge draws the shape, and a single highlight runs down the face. No bevel, no plate behind the mark.</p>
   <p>Colour sits inside the glass, tinted per app, and the mark is the app's own logo traced from the official artwork rather than redrawn by hand. Chrome keeps its four pieces and the gap around its centre. Spotify keeps its circle with the three arcs inside it. Play Store keeps its four facets. Camera is a lens: a bright rim, a dark barrel and a domed centre with the two hard reflections a real lens has, drawn to the proportions of the reference he sent.</p>
 
-  <div class="note">Only these four apps change in this build. Everything else keeps its stock icon until the rest of the drawer lands.</div>
+  <div class="note">Seventeen apps change in this build: the four above, plus WhatsApp, Instagram, YouTube, Gmail, Maps, Facebook, TikTok, Telegram, Pinterest, PayPal, Files, Kin and Sleeve. Everything else keeps its stock icon until the rest of the drawer lands.</div>
+  <div class="note">Phone, Messages, Gallery, Settings, Clock, Calendar, Music and Calculator are designed and drawn but not in this file: HyperOS uses its own package names for system apps and a wrong name fails silently, so those wait until the names are read off the phone. They are next.</div>
 
   <h2>Install</h2>
   <ol>
@@ -72,8 +73,8 @@
   <p>Nothing breaks. The worst case is that the theme never appears in the list, and your icons stay exactly as they are. To undo it at any time: <b>Themes → Default theme → Apply</b>.</p>
 
   <h2>What's inside</h2>
-  <p><code>description.xml</code>, an <code>icons</code> archive holding <code>res/drawable-xxhdpi/</code> PNGs for <code>com.android.chrome</code>, <code>com.spotify.music</code>, <code>com.android.vending</code> and <code>com.android.camera</code>, and a preview image. Same layout and same naming as the test package that already installed on this phone, so it takes the same route in.</p>
-  <p>The 512 px masters are in <a href="masters.zip" style="color:#9fb4ff">masters.zip</a>.</p>
+  <p><code>description.xml</code>, an <code>icons</code> archive holding <code>res/drawable-xxhdpi/</code> PNGs, one per app, named by the app's real package name, and a preview image. Every package name in the file was checked against the app itself - the Play listing for store apps, the built APK for Kin and Sleeve - because a wrong name installs without error and simply never shows. Same layout and same naming as the test package that already installed on this phone, so it takes the same route in.</p>
+  <p>See <a href="package-names.md" style="color:#9fb4ff">package-names.md</a> for the rule and how each name was verified. The 512 px masters are in <a href="masters.zip" style="color:#9fb4ff">masters.zip</a>.</p>
 
   <footer>Built for Eyad. Nothing here is from Xiaomi or from the app makers; the stock icons are one tap away if you don't like it.</footer>
 </div>
