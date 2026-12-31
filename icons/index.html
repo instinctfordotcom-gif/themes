@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Liquid Glass Icons</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 28px 20px 64px;
+    background: #000; color: #e9edf5;
+    font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 620px; margin: 0 auto; }
+  h1 { font-size: 26px; font-weight: 600; letter-spacing: -0.01em; margin: 0 0 6px; }
+  .sub { color: #8e97a8; font-size: 15px; margin: 0 0 22px; }
+  .hero {
+    display: block; width: 100%; height: auto; margin: 0 0 22px;
+    border-radius: 18px; border: 1px solid #23262e; background: #0b0b0d;
+  }
+  h2 { font-size: 15px; text-transform: uppercase; letter-spacing: .08em; color: #8e97a8; font-weight: 600; margin: 30px 0 10px; }
+  p { margin: 0 0 12px; color: #cdd4e0; }
+  ol, ul { margin: 0 0 12px; padding-left: 22px; color: #cdd4e0; }
+  li { margin-bottom: 9px; }
+  b, strong { color: #fff; font-weight: 600; }
+  .dl {
+    display: block; text-align: center; text-decoration: none;
+    background: #eef2ff; color: #0a0d14; font-weight: 650; font-size: 16px;
+    padding: 15px 18px; border-radius: 14px; margin: 8px 0 6px;
+  }
+  .dl:active { transform: scale(.99); }
+  .meta { text-align: center; color: #737d90; font-size: 13px; margin: 0 0 8px; }
+  .note {
+    border-left: 2px solid #2b3040; padding: 2px 0 2px 14px;
+    color: #97a1b3; font-size: 14.5px; margin: 14px 0;
+  }
+  code { font: 13px/1.4 ui-monospace, Menlo, monospace; background: #12151c; padding: 2px 6px; border-radius: 5px; color: #b8c4d8; }
+  footer { color: #5d6677; font-size: 13px; margin-top: 36px; border-top: 1px solid #171b23; padding-top: 16px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Liquid Glass Icons</h1>
+  <p class="sub">An icon pack for the Redmi Note 15 5G · HyperOS 3</p>
+
+  <img class="hero" src="at-launcher.png" alt="Chrome, Spotify, Play Store and Camera at launcher size, on a dark and on a light wallpaper">
+
+  <a class="dl" href="LiquidGlass-Icons-Phase1.mtz" download>Download the theme (.mtz)</a>
+  <p class="meta">124 KB · 4 icons · 192 px · first four of about 150</p>
+
+  <h2>What it is</h2>
+  <p>The tile is transparent glass. Your wallpaper reads through it, one thin bright edge draws the shape, and a single highlight runs down the face. No bevel, no plate behind the mark.</p>
+  <p>Colour sits inside the glass, tinted per app, and the mark is the app's own logo traced from the official artwork rather than redrawn by hand. Chrome keeps its four pieces and the gap around its centre. Spotify keeps its circle with the three arcs inside it. Play Store keeps its four facets. Camera is a plain glass mark, because it has no brand colour of its own.</p>
+
+  <div class="note">Only these four apps change in this build. Everything else keeps its stock icon until the rest of the drawer lands.</div>
+
+  <h2>Install</h2>
+  <ol>
+    <li>Download the <code>.mtz</code> above. It saves to <b>Downloads</b>. If your browser renamed it to <code>.zip</code>, rename it back so it ends in <code>.mtz</code>.</li>
+    <li>Open the <b>Themes</b> app.</li>
+    <li>Try the official way first: <b>Themes → My account</b> (bottom right) <b>→ Themes → scroll to the bottom → Import</b>. On many global HyperOS builds this button isn't there.</li>
+    <li>If there's no Import, you need an installer app, <b>MTZ Installer Pro</b> or <b>MTZ Applier</b>. Install it, allow installing unknown apps, then turn on its accessibility service (it shows up as <b>Hyper Theme Service</b> under <b>Settings → Accessibility → Downloaded apps</b>), set its battery to <b>No restrictions</b>, allow autostart, and lock it in Recents.</li>
+    <li>In the installer tap <b>Apply MTZ</b>, pick the file, and don't touch the screen until it says the theme applied.</li>
+    <li>The Themes app will probably still say <b>Default</b>. That label doesn't refresh, ignore it.</li>
+    <li><b>Reboot.</b> The launcher caches icons, and a reboot is what makes it redraw them.</li>
+  </ol>
+
+  <h2>If the phone refuses it</h2>
+  <p>Nothing breaks. The worst case is that the theme never appears in the list, and your icons stay exactly as they are. To undo it at any time: <b>Themes → Default theme → Apply</b>.</p>
+
+  <h2>What's inside</h2>
+  <p><code>description.xml</code>, an <code>icons</code> archive holding <code>res/drawable-xxhdpi/</code> PNGs for <code>com.android.chrome</code>, <code>com.spotify.music</code>, <code>com.android.vending</code> and <code>com.android.camera</code>, and a preview image. Same layout and same naming as the test package that already installed on this phone, so it takes the same route in.</p>
+  <p>The 512 px masters are in <a href="masters.zip" style="color:#9fb4ff">masters.zip</a>.</p>
+
+  <footer>Built for Eyad. Nothing here is from Xiaomi or from the app makers; the stock icons are one tap away if you don't like it.</footer>
+</div>
+</body>
+</html>
